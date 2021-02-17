@@ -9,7 +9,7 @@ This wiki will document the process our group used to develop this app.
 
 Table of Contents:
 
-Project Proposal - link to a page
+[Project Proposal](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Project-Proposal)
 
 ETL 
 * Data Exploration - description of source of data
