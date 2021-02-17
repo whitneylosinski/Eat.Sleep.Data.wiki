@@ -1,1 +1,1 @@
-[Navigate to Home page](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Project-Proposal)
+[Navigate to Home page](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki)
