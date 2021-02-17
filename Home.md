@@ -27,7 +27,9 @@ Database Integration
 * Includes at least one join using Postgres (not python/pandas)
 * Includes at least one connection string (SQLAlchemy)
 
-Machine Learning Model Development
+[Machine Learning Model Development](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Machine-Learning-Model-Development)
+
+
 *  Pre-Processing Data - description
 *  Description of feature engineering and selection with team's decision process
 *  Description of how data was split into training and testing sets
