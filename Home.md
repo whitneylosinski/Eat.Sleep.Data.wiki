@@ -48,7 +48,8 @@ ML Model fine tuning
 *  How the model addresses the problem we are solving
 *  Statistical analysis
 
-Dashboard
+[Dashboard](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Dashboard)
+
 *  Development technology
 *  Flask integration
 *  How Published and how to use
