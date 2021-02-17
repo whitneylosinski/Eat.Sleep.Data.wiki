@@ -2,3 +2,54 @@
 <img src="https://www.scnashville.org/uploads/8/3/3/8/83385630/nashville-skyline-hdr_orig.jpg" width="200" align="right"/>
 
 # Welcome to the Eat.Sleep.Data wiki!
+
+Have you ever thought about creating an AirBnb in your home but wondered how much money you could get for it?  Well, this app solves that problem for you.  Just use the drop down lists to select the neighborhood where your home is located and identify the amenities you will provide and the app will produce the expected rental rate you might receive.  This app currently works for Nashville, TN neighborhoods but can be expanded to include other cities.  
+
+This wiki will document the process our group used to develop this app.  
+
+Table of Contents:
+
+Project Proposal - link to a page
+
+ETL 
+* Data Exploration - description of source of data
+* Decision process of what to keep and what to discard
+* Data Cleaning
+
+Database Integration
+* Data Hosting
+* ERD
+* Includes at least one join using Postgres (not python/pandas)
+* Includes at least one connection string (SQLAlchemy)
+
+Machine Learning Model Development
+*  Pre-Processing Data - description
+*  Description of feature engineering and selection with team's decision process
+*  Description of how data was split into training and testing sets
+ 
+First pass Test preliminary ML models
+*  Explain selection of model choice limitations and benefits
+*  Multiple Regression on all data
+
+Clean data after preliminary ML run
+*  Colinearity matrix
+
+ML Model fine tuning
+*  Explain changes in model choice if there was a change between Seg 2 and 3
+*  Description of how the model was trained
+*  Description and explanation of confusion matrix and final score
+*  How the model addresses the problem we are solving
+*  Statistical analysis
+
+Dashboard
+*  Development technology
+*  Flask integration
+*  How Published and how to use
+
+
+
+
+
+
+
+
