@@ -12,9 +12,12 @@ Table of Contents:
 [Project Proposal](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Project-Proposal)
 
 ETL 
-* Data Exploration - description of source of data
-* Decision process of what to keep and what to discard
-* Data Cleaning
+1.   Extract  
+    * Data Exploration - description of source of data
+2.   Transform  
+    * Decision process of what to keep and what to discard
+    * Data Cleaning
+3.   Load  
 
 Database Integration
 * Data Hosting
