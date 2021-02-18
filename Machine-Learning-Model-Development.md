@@ -7,7 +7,12 @@ Dependencies:
 *  pandas
 *  numpy
 *  sqlalchemy create_engine
-*  psycopg2 - this needs to be pip installed on machine to connect to Postgres database
+*  psycopg2 - this needs to be installed to connect to Postgres database
+  ```
+ # go to anaconda python data prompt and run 
+  conda deactivate
+  conda install psycopg2
+```
 *  time
 *  path from pathlib
 *  matplotlib
