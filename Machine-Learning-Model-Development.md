@@ -2,7 +2,7 @@
 
 We chose to start with a multiple linear regression model to be run on all of the features in the dataset.  Since our target variable is "Price" which is continuous, we have selected to look at models that can predict continuous variables.  
 
-Dependencies:
+1.  Dependencies:
 
 *  pandas
 *  numpy
@@ -21,9 +21,12 @@ Dependencies:
 *  sklearn - StandardScaler
 
 
+2.  Connect to Postgres database hosted on heroku
+
+Note that Heroku rotates credentials periodically and updates applications where the database is attached so the credentials can change. 
 
 
-1.  Dropped the following variables for first pass:
+3.  Dropped the following variables for first pass:
 
 *  Long
 * Lat
