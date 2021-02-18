@@ -22,8 +22,9 @@ Table of Contents:
 3.   Load  
 
 Database Integration
-* Data Hosting
-* ERD
+* [Data Hosting](https://user-images.githubusercontent.com/70525492/108415312-ff0d0600-71f2-11eb-8a8d-e3c91706d3f5.png)
+
+* [ERD](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/EDR_Diagram_Eat_Sleep_Data.png)
 * Includes at least one join using Postgres (not python/pandas)
 * Includes at least one connection string (SQLAlchemy)
 
