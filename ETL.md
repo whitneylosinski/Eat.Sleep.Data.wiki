@@ -1,6 +1,8 @@
-A detailed description of how we extracted, transformed & loaded our dataset.
+![logo](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/Web_Page_Design/Resources/logo.png)
+<img src="https://www.huttonhotel.com/images/hero/partial/dt-broadway.jpg" width="300" align="right"/>
 
-## Extract
+
+# Extract
 
 Once the team decided on the Airbnb project, all members researched potential data sources online.  During this search, the following was discovered:
 
@@ -23,7 +25,7 @@ The other data sources explored but ultimately not used, are as follows:
 4. **Weather data** - Weather was considered as an additional impact on the suggested price but the team decided to look at seasonal trends rather than weather for the model. (https://openweathermap.org/history)
 5. **Tourism data** - Tourism trends were also considered as an additional impact on price but the team decided the calendar.csv data from Inside Airbnb would already account for seasonal tourism trends. (https://www.visitmusiccity.com/, https://opentripmap.io/product, https://www.songkick.com/developer/upcoming-events-for-metro-area & https://data.tn.gov/dataset?organization=department-of-tourist-development)
 
-## Transform
+# Transform
 
 The first steps to transforming the data were cleaning the datasets and extracting the specific data that we needed for our analysis.  This included eliminating non-relevant columns from the listings_full.csv and calendar.csv, parsing out the amenities listed in the amenities column of the full_listing.csv, and extracting the month and weekday/weekend classification from each of the dates in the calendar.csv.  A description of each proess is below.
 
@@ -39,7 +41,7 @@ The first steps to transforming the data were cleaning the datasets and extracti
 
    To extract the calendar data ...
 
-## Load
+# Load
    After the data was properly cleaned and transformed to fit our needs, the cleaned tables were uploaded into a PostgreSQL database hosted on Heroku.  Below is the Entity Relationship Diagram (ERD) for the the database.
 
 ![ERD Diagram](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/EDR_Diagram_Eat_Sleep_Data.png)
