@@ -50,7 +50,20 @@ The first steps to transforming the data were cleaning the datasets and extracti
 
 3. **Extracting Calendar Data:**
 
-   To extract the calendar data ...
+   The calendar year data file included columns
+
+
+* listing_id - this is the Airbnb location listing ID that matches up with the ID on the full_listings file
+* date - the data is every day in the calendar year scraped.  It shows the current price on the day of the year so there are 365 entries for each listing_id
+*  available - boolean t/f - this columns is dropped since it is not relevant to predicting the price
+*  price - this is the price that matches the listings_full price
+*  adjusted_price - we don't know exactly what this is but is only different from "price" on a few locations so we dropped this column
+*  minimum_nights - this was dropped because not relevant to the prediction
+*  maximum_nights - this was dropped because not relevant to the prediction
+
+After reducing the file to just the listing_id, date and price, we reduced the file again to categorize the days of the week into weekday versus weekend date.  Although many locations do not vary their pricing, there are many who do but clearly the difference is Friday/Saturday versus all other.  So we created new variables to identify whether the date is a weekday or weekend.
+
+We also created a new variable to indicate the month of the rental.  This is in order to see if the price varies due to seasonality.  So in the end the file is reduced from over 2M records to 143K with entries for each listing_id for weekdays in each month and weekends in each month.  We also renamed the listing_ID to just ID to match the other files as this is our key variable for merging the files. 
 
 # Load
    After the data was properly cleaned and transformed to fit our needs, the cleaned tables were uploaded into a PostgreSQL database hosted on Heroku.  Below is the Entity Relationship Diagram (ERD) for the the database.
