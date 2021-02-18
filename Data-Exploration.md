@@ -1,4 +1,4 @@
-## EXTRACT DATA
+## Data Exploration
 
 Once the team decided on the Airbnb project, all members researched potential data sources on line.  During this search, the following was discovered:
 
