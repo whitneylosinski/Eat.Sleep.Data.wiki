@@ -1,5 +1,23 @@
 ## Machine Learning Model Development
 
+We chose to start with a multiple linear regression model to be run on all of the features in the dataset.  Since our target variable is "Price" which is continuous, we have selected to look at models that can predict continuous variables.  
+
+Dependencies:
+
+*  pandas
+*  numpy
+*  sqlalchemy create_engine
+*  psycopg2 - this needs to be pip installed on machine to connect to Postgres database
+*  time
+*  path from pathlib
+*  matplotlib
+*  sklearn.linear_model - LinearRegression
+*  sklearn - LabelEncoder
+*  sklearn - StandardScaler
+
+
+
+
 1.  Dropped the following variables for first pass:
 
 *  Long
