@@ -25,9 +25,22 @@ The other data sources explored but ultimately not used, are as follows:
 
 ## Transform
 
+The first steps to transforming the data were cleaning the datasets and extracting the specific data that we needed for our analysis.  This included eliminating non-relevant columns from the listings_full.csv and calendar.csv, parsing out the amenities listed in the amenities column of the full_listing.csv, and extracting the month and weekday/weekend classification from each of the dates in the calendar.csv.  A description of each proess is below.
 
+1. **Eliminating Non-Relevant Columns:**
+
+   When deciding which rows to eliminate, ...
+
+2. **Parsing out Amenities:**
+
+   Parsing the amenities was done by first ...
+
+3. **Extracting Calendar Data:**
+
+   To extract the calendar data ...
 
 ## Load
+   After the data was properly cleaned and transformed to fit our needs, the cleaned tables were uploaded into a PostgreSQL database hosted on Heroku.  Below is the Entity Relationship Diagram (ERD) for the the database.
 
 ![ERD Diagram](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/EDR_Diagram_Eat_Sleep_Data.png)
 
