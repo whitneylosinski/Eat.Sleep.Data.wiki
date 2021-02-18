@@ -1,4 +1,4 @@
-![logo](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/Web_Page_Design/Resources/logo.png)
+![logo](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/logo.png)
 <img src="https://www.huttonhotel.com/images/hero/partial/dt-broadway.jpg" width="280" align="right"/>
 
 
@@ -37,15 +37,15 @@ The first steps to transforming the data were cleaning the datasets and extracti
 
    Parsing the amenities was done by first extracting the 'id' and 'amenities' columns from the listings_full.csv file and putting them into their own separate dataframe called amenities_df.  After view the dataframe it was clear that the data was not in a usable format that could be run through our machine learning model.  The data was in the form of a list and the format of each list item was inconsistent.  Some items contained brackets, quotes, parenthesis, etc.  
 
-   ![amenities_df](PNGs/amenities_df.png)
+   ![amenities_df](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/amenities_df.png)
 
    To clean and standardize the data, we converted all of the text to lowercase letters, replaced all spaces with underscores, and removed all special characters.  This ensured that when the data was parsed, there wouldn't be any amenities that were split into two columns due to differences in capitalization or special characters.
 
-   ![amenities_df](PNGs/amenities_df_cleaned.png) 
+   ![amenities_df](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/amenities_df_cleaned.png) 
 
    With the lists of amenitites cleaned, the data was parsed by iterrating over each row of the dataframe and splitting the amenity list in each row at every comma.  We then used a for loop and the `.loc` function to determine if the each amenity was in the list for each row.  If it was in the row, it was assigned a value of 1.  By default, if it was not in the list it was given a NaN value.  We then used the `.fillna` function to replace all of the NaN values with zero.  The final step was to drop the original 'amenities' column, review the dataframe to make sure the parsing worked, and then upload the dataframe to our PostgreSQL database.  However, when uploading the data, we got an error that one of the columns did not have a name so we had to go back and drop that column as well.  The unlabeled column was most likely an error in the data where there were two commas together with no amenity listed between them.
 
-   ![amenities_df_split](PNGs/amenities_df_split.png) 
+   ![amenities_df_split](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/amenities_df_split.png) 
  
 
 3. **Extracting Calendar Data:**
