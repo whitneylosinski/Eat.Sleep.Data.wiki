@@ -12,6 +12,7 @@ Based on the data available and time for the project, the team decided to use th
 
 The Airbnb data was downloaded from "Inside Airbnb" and includes the following data sets:
 
+
 1.  listings_full.csv - this was a zipped file that we have unzipped and saved as a csv in our Resources Folder
 2.  neighborhoods.geojson - this file is used for a map of the neighborhoods on the Web app
 3.  calendar.csv - this file gives the location prices by date for each location id and will be used to test seasonality of price and day of week variability
@@ -19,5 +20,6 @@ The Airbnb data was downloaded from "Inside Airbnb" and includes the following d
 
 
 
+![ERD Diagram](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/EDR_Diagram_Eat_Sleep_Data.png)
 
 
