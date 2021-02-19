@@ -21,10 +21,17 @@ In order to run the regression on neighborhood, we were required to change the v
 
 ![]()  link to graph of skewed
 ![]()  link to graph of log
+
+
 ![Average Price in Neighborhood by rank](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/Betsy/Resources/NeighborhoodRegression.PNG)
 The r2 from sklearn metrics - r2_score for this model is .9311 which is very high. 
 
 
 In the collinearity matrix, we  noted that all the review variables were highly correlated with each other.   The regression analysis on the review scores only shows there is not a good correlation between the reviews and price so we dropped all the review variables.  
 
-![regression review level vs average price]
+![regression review level vs average price]()
+
+
+
+
+
