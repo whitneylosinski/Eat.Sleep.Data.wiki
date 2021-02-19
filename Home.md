@@ -44,6 +44,8 @@ First pass Test preliminary ML models
 *  Explain selection of model choice limitations and benefits
 *  Multiple Regression on all data
 
+[Feature Selection]()
+
 Clean data after preliminary ML run
 *  Colinearity matrix
 
