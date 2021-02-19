@@ -13,3 +13,4 @@ Based on this analysis, we bucketed some amenity variables together
 
 We also noted that all the review variables were highly correlated with each other.  So we did a regression analysis on the review scores only and found there is not a good correlation between the reviews and price so we dropped all the review variables.  
 
+![regression review level vs average price]
