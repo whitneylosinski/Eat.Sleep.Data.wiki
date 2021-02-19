@@ -44,7 +44,7 @@ First pass Test preliminary ML models
 *  Explain selection of model choice limitations and benefits
 *  Multiple Regression on all data
 
-[Feature Selection]()
+[Feature Selection](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Feature-Selection)
 
 Clean data after preliminary ML run
 *  Colinearity matrix
