@@ -93,7 +93,7 @@ The first steps to transforming the data were cleaning the datasets and extracti
    We also created a new variable to indicate the month of the rental.  This is in order to see if the price varies due to seasonality.  So in the end the file is reduced from over 2M records to 143K with entries for each listing_id for weekdays in each month and weekends in each month.  We also renamed the listing_ID to just ID to match the other files as this is our key variable for merging the files. 
 
 # Load
-   After the data was properly cleaned and transformed to fit our needs, the cleaned tables were uploaded into a PostgreSQL database hosted on Heroku.  Below is the Entity Relationship Diagram (ERD) for the the database.
+   After the data was properly cleaned and transformed to fit our needs, the cleaned tables were uploaded into a PostgreSQL database hosted on Heroku.  Below is the Entity Relationship Diagram (ERD) for the database.
 
 ![ERD Diagram](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/ERD_Diagram_Eat_Sleep_Data.png)
 
