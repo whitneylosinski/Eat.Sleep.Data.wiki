@@ -1,6 +1,13 @@
+Note:  this page is under development as we progress with the model.
+
 ## Machine Learning Model Development
 
-We chose to start with a multiple linear regression model to be run on all of the features in the dataset.  Since our target variable is "Price" which is continuous, we have selected to look at models that can predict continuous variables.  
+Click the following link to go to the preliminary exploratory linearRegressor model:
+
+![MLR model ](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/mlr_model/mlr_model.ipynb)
+
+
+We chose to start with a multiple linear regression model because we have a continuous target variable. We also want to run it on all of the features in the dataset so we can explore all features before making eliminations or adjustments.  Since our target variable is "Price" which is continuous, we have selected to look at models that can predict continuous variables.  
 
 1.  Dependencies:
 
