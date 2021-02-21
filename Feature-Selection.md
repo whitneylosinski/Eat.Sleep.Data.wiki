@@ -4,6 +4,8 @@ After developing and running our initial model, it was clear that additional dat
 
 1.  Ran multi-collinearity matrix
 
+![](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/mlr_model/colinearity_matrix.ipynb)
+
 
 Based on this analysis, we bucketed some amenity variables together
 
