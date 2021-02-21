@@ -14,7 +14,7 @@ The team initially thought we could incorporate attractions and events near the 
 
 Based on the data available and time limit for the project, the team decided to use the Inside Airbnb data and limit it so Nashville, TN.  The Airbnb data downloaded from "Inside Airbnb" includes the following data sets from the Nashville data compiled on January 14, 2020:
 
-1.  **listings_full.csv** - Includes nearly 6,000 Airbnb listing for Nashville with 94 columns describing different features of the listing, including one column with a list of all the amenities included in the listing.  This was a zipped file that we have unzipped and saved as a csv in our Resources Folder.
+1.  **listings_full.csv** - Includes nearly 6,000 Airbnb listing for Nashville with 106 columns describing different features of the listing, including one column with a list of all the amenities included in the listing.  This was a zipped file that we have unzipped and saved as a csv in our Resources Folder.
 2.  **neighborhoods.geojson** - Includes geojson data for mapping the neighborhoods that are listed in the data.  This file is used for a map of the neighborhoods on the Web app.
 3.  **calendar.csv** - This file lists the listing prices by date for each listing id.  It will be used to test seasonality of price and variability between weekdays or weekends.   
 
