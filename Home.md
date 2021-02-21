@@ -23,7 +23,7 @@ Table of Contents:
 
 Database Integration
 
-1.[Data Hosting](https://user-images.githubusercontent.com/70525492/108415312-ff0d0600-71f2-11eb-8a8d-e3c91706d3f5.png)
+1.[Data Hosting](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Database)
    * Data are hosted through Heroku Postgres
    * Raw data were uploaded to Postgres table and pulled through coding to perform ETL
     
