@@ -40,7 +40,7 @@ The first steps to transforming the data were cleaning the datasets and extracti
     * Calculated fields
     * Market / Country (since only Nashville is being focused)
 
-   There were total of 5,998 rows of data in the dataframe
+   Total 5,998 rows of data in the dataframe
    ![full_listings_df](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/full_listings_df.png)
 
    The number of null values were determined with the remaining data columns and the following features were dropped
