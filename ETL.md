@@ -29,9 +29,37 @@ The other data sources explored but ultimately not used, are as follows:
 
 The first steps to transforming the data were cleaning the datasets and extracting the specific data that we needed for our analysis.  This included eliminating non-relevant columns from the listings_full.csv and calendar.csv, parsing out the amenities listed in the amenities column of the full_listing.csv, and extracting the month and weekday/weekend classification from each of the dates in the calendar.csv.  A description of each proess is below.
 
-1. **Eliminating Non-Relevant Columns:**
+1. **Eliminating Non-Relevant Columns in full_listings:**
 
-   When deciding which rows to eliminate, ...
+   The full listings data were reviewed and the following features were eliminate:
+    * Descriptive variables
+    * Photo variables 
+    * All other links (eg. listings_url)
+    * Host names
+    * Street names
+    * Calculated fields
+    * Market / Country (since only Nashville is being focused)
+
+   There were total of 5,998 rows of data in the dataframe
+   ![full_listings_df](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/full_listings_df.png)
+
+   The number of null values were determined with the remaining data columns and the following features were dropped
+
+    * Weekly price - 5533 rows with null values
+    * Monthly price - 5608 rows with null values
+    * Square feet - 5979 rows with null values
+ 
+   The remaining steps were conducted to have a cleaned dataframe from 106 columns to 33 columns
+
+    * Convert price from object data type to float and remove "$" and ","
+    * Fill nulls with Zeros
+    * Create new variables to determine if a host has receive review or not
+    * Create new variables to determine to length a host has hosted airbnb since the last data scraped date
+    
+
+     
+![full_listings_df_cleaned](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/full_listings_df_cleaned.png)
+   
 
 2. **Parsing out Amenities:**
 
