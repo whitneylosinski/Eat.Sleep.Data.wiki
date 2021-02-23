@@ -16,6 +16,8 @@ the price is clearly not normally distributed across neighborhoods.  So the foll
 
 This is closer to normally distributed so we may want to make our predictive variable Log (X) to see if that helps.
 
+
+
 I ran linear regression on just the listing and Calendar year  (no amenities).  I used X.shape
 X_new = SelectKBest(chi2,k=20).fit_transform(X,y)
 X_new.shape
@@ -60,6 +62,9 @@ So another cleaning of the data will include:
 *  is superhost - correlated
 *  room type - correlated
 
+2nd Cleaning data set will include the drops and keeps from this list.  
+
+Ranking - will rank neighborhood and property-type by average price.
 
 
 
