@@ -41,15 +41,25 @@ the R2 from this ranking is 0.50.  This graph reveals that there is an outlier a
 
 So another cleaning of the data will include:
 
-neighbourhood_cleansed - map to rank
-property_type - map to rank
-accomodates - has .95 R2 as is
-bedrooms - no correlation - drop this  R2 .02
-review_scores - A look at all the review score variables shows there is a lot of multicollinearity.  the overall review_score_rating has a low R2 at .14.   The review_score_value however has a correlation at 0.46.  We also recognize that the rows with no reviews have been set to 0 so that value should be looked at differently than the other ones.    The review_scores_value is negatively correlated with price because people who rent them feel they are getting more value from the lower priced airbnbs.  For now we are going to remove all review scores because the app is intended for new airbnb listers who don't have a score.  (although the input value for this could be 0)
-review_scores_cleanliness - has negative correlation - the higher the score the cheaper the price.  This doesn't make sense so best to remove all review scores.
-is_business_travel_ready - all the same value so drop this
-has_availability - all the same value so drop this
-require_guest_profile_picture and  require_guest_phone_verification - have exactly the same average which makes it suspicious.  
-days_host - no correlation so drop this - only 42 instances out of 6000 so dropping this.
+*  neighbourhood_cleansed - map to rank
+*  property_type - map to rank
+*  accomodates - has .95 R2 as is
+*  bedrooms - no correlation - drop this  R2 .02
+*  review_scores - A look at all the review score variables shows there is a lot of multicollinearity.  the overall review_score_rating has a low R2 at .14.   The review_score_value however has a correlation at 0.46.  We also recognize that the rows with no reviews have been set to 0 so that value should be looked at differently than the other ones.    The review_scores_value is negatively correlated with price because people who rent them feel they are getting more value from the lower priced airbnbs.  For now we are going to remove all review scores because the app is intended for new airbnb listers who don't have a score.  (although the input value for this could be 0)
+*  review_scores_cleanliness - has negative correlation - the higher the score the cheaper the price.  This doesn't make sense so best to remove all review scores.
+*  is_business_travel_ready - all the same value so drop this
+*  has_availability - all the same value so drop this
+*  require_guest_profile_picture and  require_guest_phone_verification - only 42 entries out of 6,000 so drop  
+*  days_host - no correlation so drop this 
+*  Cleaning_fee - positive correlation, about 397 have NaNs so filling this in with 0 assuming no cleaning fee
+*  security_deposit required - correlated, 960 have missing values so filling with 0 and assuming no security deposit
+*  bathrooms - highly correlated
+*  host_listings count - correlated
+*  bed_type - correlated
+*  cancellation policy - correlated
+*  is superhost - correlated
+*  room type - correlated
+
+
 
 
