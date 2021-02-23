@@ -51,3 +51,11 @@ x = all features except price
 
 Dropped price
 Now Scaled
+
+Ran the model with the "stratify" option in train test and split which results in this error:
+
+ValueError: The least populated class in y has only 1 member, which is too few. The minimum number of groups for any class cannot be less than 2.
+
+This means that the Villa row is probably causing problems since it has a lot of variables that no other ones have so we need to drop this row. 
+
+
