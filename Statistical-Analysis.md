@@ -66,5 +66,4 @@ So another cleaning of the data will include:
 
 Ranking - will rank neighborhood and property-type by average price.
 
-
-
+The ranking of these fields does not help the regression because there is still a high variability within neighborhood.  When running the first graph above, although the means seem to be highly correlated to neighborhood, the variance is very high within the neighborhoods.  Random Forest will probably be the best model for this data since so many variables are categorical.  
