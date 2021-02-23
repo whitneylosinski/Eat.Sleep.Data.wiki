@@ -22,3 +22,22 @@ X_new.shape
 
 which is a feature selector built in sklearn to try and get best features.  The highest individual came out as only 9% R2 based on host days.  Increasing to k=20 increases the R2 to .50.  Changing y to log(y) increases the R2 to .57 which is similar to results including all amenities feature.
 
+
+Another problem with running the linearRegressor is that the independent variables should also be continuous but in our data sets, they are categorical or dichotomous.  The example above of the neighborhood reveals that this variable is categorical - the question asked of the model is which neighborhood does the data point belong to?  So we need to convert this to a continuous variable that is suitable for linear regression.  So to examine this, we created a linear regression file for all the full_listing variables individually.  
+
+If we just take the encoded neighborhood_cleansed value and try to run a linear regression on that, we get the following scatter plot and very low R2:
+
+![unranked]()
+
+However, just looking at the graph above, there is definitely a difference in price by neighborhood.  So now if instead of just taking the number name of the neighborhood, we rank them by the average price in the neighborhood, we now get the following linear regressions with R2 of 93%.
+
+![ranked by average price]()
+
+Running this type of analysis through the others variables reveals that the "property_type" also requires ranking.  This variable is just names that get label encoded randomly.  Whereas ranking them by average for that property type also gives a good regression.  
+
+![property_type ranked](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/Betsy/Resources/Property_type_by_rank.PNG)
+
+This graph also reveals that there is an outlier amongst the property types.  It turns out that there is one very large villa in the airbnb listings that is an outlier in many ways that shows up in the amenities as well.  
+
+
+
