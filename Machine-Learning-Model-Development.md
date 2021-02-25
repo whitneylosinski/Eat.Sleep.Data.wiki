@@ -58,4 +58,6 @@ ValueError: The least populated class in y has only 1 member, which is too few. 
 
 This means that the Villa row is probably causing problems since it has a lot of variables that no other ones have so we need to drop this row. 
 
+Noted that several categorical variables such as neighborhood should be OneHotEncoded rather than label encoded.  Added the OneHotEncoding on all objects except dropping the binary.  This gives 35 columns for Neighborhood.  
 
+Added various evaluation metrics.  All produced very high correlations and scores.  
