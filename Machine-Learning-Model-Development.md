@@ -7,7 +7,7 @@ Click the following link to go to the preliminary exploratory linearRegressor mo
 ![MLR model ](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/mlr_model/mlr_model.ipynb)
 
 
-We chose to start with a multiple linear regression model because we have a continuous target variable. We also want to run it on all of the features in the dataset so we can explore all features before making eliminations or adjustments.  Since our target variable is "Price" which is continuous, we have selected to look at models that can predict continuous variables.  
+Since our target variable is "Price" which is continuous, we have selected to look at models that can predict continuous variables.  We chose to start with a multiple linear regression model.  The following is the steps included in the model:
 
 1.  Dependencies:
 
@@ -28,35 +28,56 @@ We chose to start with a multiple linear regression model because we have a cont
 *  sklearn - StandardScaler
 
 
-2.  Connect to Postgres database hosted on heroku
+2.  Connect to Postgres database hosted on Heroku
+
+*  Imports the three cleaned databases that have a key value of "id"
+*  Credentials to access the database are included in the code
 
 Note that Heroku rotates credentials periodically and updates applications where the database is attached so the credentials can change. 
-
 
 3.  Dropped the following variables for first pass:
 
 *  Long
-* Lat
-* Price - used price from CY dataset rather than full listings
-* host since
-* date scraped
-*   These two are combined into the variable days hosting by taking the difference between them.
+*  Lat
+*  Price - used price from CY dataset rather than full listings
+*  host since
+*  date scraped
+   *  These two are combined into the variable days hosting by taking the difference between them.
 
-After merging by ID, dropped ID since it is a unique identifier
+4.  Merge the 3 data files
 
-Used label Encoder to transform variables
+*   After merging by ID, dropped ID since it is a unique identifier
 
-target y = price
-x = all features except price
+5.   Use label Encoder on the object variables except the binary ones
 
-Dropped price
+*  Merge the new Label Encoded variables into the merged dataset and drop the original named variables
+*  Neighborhood is 1 - 35 but this is not numerically related to the price - these are randomly named. 
+
+6. The data is divided between X and y to get ready for the MLM training
+*  X = merged file less the target variable "price"
+*  y = target variable "price"
+
+7.  The data is now split between test and Training data sets using the default 75/25 split.  
+*  Ran the model with the "stratify" option in train test and split which results in this error:
+ValueError: The least populated class in y has only 1 member, which is too few. The minimum number of groups for any class cannot be less than 2.
+*  Removed the stratify option for baseline
+
+8.  Scaled the X_test and X_train because some of the variables have large values and many are just 1,0
+
+9.  
+
+
+
+
+
+
 Now Scaled
 
-Ran the model with the "stratify" option in train test and split which results in this error:
 
-ValueError: The least populated class in y has only 1 member, which is too few. The minimum number of groups for any class cannot be less than 2.
 
-This means that the Villa row is probably causing problems since it has a lot of variables that no other ones have so we need to drop this row. 
+
+
+
 
 Noted that several categorical variables such as neighborhood should be OneHotEncoded rather than label encoded.  Added the OneHotEncoding on all objects except dropping the binary.  This gives 35 columns for Neighborhood.  
 
