@@ -1,6 +1,9 @@
 ![logo](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/logo.png)
 <img src="https://www.huttonhotel.com/images/hero/partial/dt-broadway.jpg" width="280" align="right"/>
 
+
+## Dashboard Schema
+
 The initial dashboard design includes a header, jumbotron, drop down boxes for the user to select different featers of the listing and check boxes for the user to select which amenities their listing has.  
 
 The team is also working on adding a map of the Nashville area with outlines of the different neighborhoods as defined by Airbnb.
@@ -9,6 +12,8 @@ The idea for the map is that the user will enter the address of their location, 
 
 Below is an initial outline of what the team has in mind for the dashboard.
 
-![image](https://user-images.githubusercontent.com/70525492/109432866-ea8af380-79d2-11eb-86b6-2ad6abb7b125.png)
+![dashboard_schema](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/dashboard_schema.png)
+
+![preliminary_dashboard](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/preliminary_dashboard.png)
 
 
