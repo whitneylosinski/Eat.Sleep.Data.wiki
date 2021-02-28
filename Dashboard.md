@@ -12,7 +12,7 @@ The dashboard is the user interface of the project so the team wanted to make an
 
   ![dashboard_schema](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/dashboard_schema.png)
 
-The dashboard was designed using HTML5 and JavaScript for incorporating the map.
+The layout of the dashboard was designed using HTML5 and Bootstrap.  The map was incorporated using a mapbox API and JavaScript.
 
 The map feature of the app contains outlines of the different districts of Nashville area as defined by Airbnb.  The idea for the map is that the user will enter the address of their rental, this will be run through geocoder to get the latitude and longitude of the location, which will then drop a pin on the map so the user can see which district their location is in.  They will then select the district through a drop down box since we do not have time to develop the technology to determine the neighborhood based on the address.
 
