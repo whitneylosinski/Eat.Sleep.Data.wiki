@@ -9,5 +9,6 @@ The idea for the map is that the user will enter the address of their location, 
 
 Below is an initial outline of what the team has in mind for the dashboard.
 
+![image](https://user-images.githubusercontent.com/70525492/109432866-ea8af380-79d2-11eb-86b6-2ad6abb7b125.png)
 
 
