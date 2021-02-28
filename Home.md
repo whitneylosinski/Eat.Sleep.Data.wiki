@@ -9,7 +9,7 @@ This wiki will document the process our group used to develop this app.
 
 Table of Contents:
 
-## [Project Proposal](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Project-Proposal)
+### [Project Proposal](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Project-Proposal)
 
 [ETL](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/ETL)
 
