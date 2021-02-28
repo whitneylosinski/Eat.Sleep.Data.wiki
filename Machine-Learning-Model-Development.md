@@ -1,3 +1,6 @@
+![logo](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/logo.png)
+<img src="https://www.huttonhotel.com/images/hero/partial/dt-broadway.jpg" width="280" align="right"/>
+
 Note:  this page is under development as we progress with the model.
 
 ## Machine Learning Model Development
