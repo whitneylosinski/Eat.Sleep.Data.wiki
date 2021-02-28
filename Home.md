@@ -64,7 +64,9 @@ ML Model fine tuning
 
 Lets put the web app link in that picture
 
+Presentation
 
+[Eat.Sleep.Data on Google Slides](https://docs.google.com/presentation/d/1Zc1F9oELCDqSdckrNKxSkt8MXX__JlBjGESOXU5EHIo/edit?usp=sharing)
 
 
 
