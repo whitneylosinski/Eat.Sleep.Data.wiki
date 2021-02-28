@@ -2,8 +2,6 @@
 <img src="https://www.huttonhotel.com/images/hero/partial/dt-broadway.jpg" width="280" align="right"/>
 
 
-## Schema
-
 The dashboard is the user interface of the project so the team wanted to make an easy to use, visually appealing web page that catches the eye of the user.  The initial design idea was for the dashboard to contain the follow features as shown on the schema below:
    - Header: space at the top of the page to include our team logo and any links
    - Jumbotron: an appealing picture of Nashville that catches the users eye, possibly with a description of what the app does
@@ -13,8 +11,6 @@ The dashboard is the user interface of the project so the team wanted to make an
    - Output: where the listing price is displayed after calculation
 
   ![dashboard_schema](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/dashboard_schema.png)
-
-## Technology
 
 The dashboard was designed using HTML5 and JavaScript for incorporating the map.
 
