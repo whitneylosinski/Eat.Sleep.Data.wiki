@@ -2,7 +2,7 @@
 <img src="https://www.huttonhotel.com/images/hero/partial/dt-broadway.jpg" width="280" align="right"/>
 
 ### To make the Airbnb prediction model into a functional product, a Flask app was developed and deployed via Heroku. 
-### Here is a link to the production version of the web app: [Production Web App](https://airbnb-price-prediction-pro.herokuapp.com/)
+### Here is a link to the production version of the web app: [Production Web App](https://airbnb-price-prediction-pro.herokuapp.com/) [TBD]
 
 ### Required Components
 * index.html - Webpage
