@@ -11,7 +11,7 @@ Table of Contents:
 
 ### [Project Proposal](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Project-Proposal)
 
-[ETL](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/ETL)
+### [ETL](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/ETL)
 
 
 1.   Extract  
@@ -21,7 +21,7 @@ Table of Contents:
     * Data Cleaning
 3.   Load  
 
-Database Integration
+### Database Integration
 
 1.[Data Hosting](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Database)
    * Data are hosted through Heroku Postgres
@@ -33,7 +33,7 @@ Database Integration
 * Includes at least one join using Postgres (not python/pandas)
 * Includes at least one connection string (SQLAlchemy)
 
-[Machine Learning Model Development](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Machine-Learning-Model-Development)
+### [Machine Learning Model Development](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Machine-Learning-Model-Development)
 
 
 *  Pre-Processing Data - description
@@ -44,7 +44,7 @@ First pass Test preliminary ML models
 *  Explain selection of model choice limitations and benefits
 *  Multiple Regression on all data
 
-[Feature Selection](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Feature-Selection)
+#### [Feature Selection](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Feature-Selection)
 
 Clean data after preliminary ML run
 *  Colinearity matrix
@@ -56,7 +56,7 @@ ML Model fine tuning
 *  How the model addresses the problem we are solving
 *  Statistical analysis
 
-[Dashboard](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Dashboard)
+### [Dashboard](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Dashboard)
 
 *  Development technology
 *  Flask integration
@@ -64,7 +64,7 @@ ML Model fine tuning
 
 Lets put the web app link in that picture
 
-Presentation
+### Presentation
 
 [Eat.Sleep.Data on Google Slides](https://docs.google.com/presentation/d/1Zc1F9oELCDqSdckrNKxSkt8MXX__JlBjGESOXU5EHIo/edit?usp=sharing)
 
