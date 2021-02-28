@@ -9,3 +9,5 @@
 * app.py - Flask App and Webpage Routes
 * airbnb_price_predict.py - Python functions for taking inputs, predicting price using saved model, and returning results
 * Procfile - Heroku required file
+
+### The web app will take several inputs from the user, such as # of people the property can accommodate, # of bedrooms, etc. These inputs will be fed into a python file which loads the prediction model and will return the best price for the user. 
