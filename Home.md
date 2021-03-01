@@ -14,27 +14,24 @@ Table of Contents:
 ### [ETL](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/ETL)
 
 
-1.   Extract  
-    * Data Exploration - description of source of data
-2.   Transform  
-    * Decision process of what to keep and what to discard
-    * Data Cleaning
-3.   Load  
+1. Extract  
+   * Data Exploration - description of source of data
+2. Transform  
+   * Decision process of what to keep and what to discard
+   * Data Cleaning
+3. Load  
 
 ### Database Integration
 
-1.[Data Hosting](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Database)
+1. [Data Hosting](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Database)
    * Data are hosted through Heroku Postgres
    * Raw data were uploaded to Postgres table and pulled through coding to perform ETL
     
-
-
-2.[ERD](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/EDR_Diagram_Eat_Sleep_Data.png)
-* Includes at least one join using Postgres (not python/pandas)
-* Includes at least one connection string (SQLAlchemy)
+2. [ERD](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/EDR_Diagram_Eat_Sleep_Data.png)
+   * Includes at least one join using Postgres (not python/pandas)
+   * Includes at least one connection string (SQLAlchemy)
 
 ### [Machine Learning Model Development](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Machine-Learning-Model-Development)
-
 
 *  Pre-Processing Data - description
 *  Description of feature engineering and selection with team's decision process
@@ -44,7 +41,7 @@ First pass Test preliminary ML models
 *  Explain selection of model choice limitations and benefits
 *  Multiple Regression on all data
 
-#### [Feature Selection](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Feature-Selection)
+### [Feature Selection](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Feature-Selection)
 
 Clean data after preliminary ML run
 *  Colinearity matrix
