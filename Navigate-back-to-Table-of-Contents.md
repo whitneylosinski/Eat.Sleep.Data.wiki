@@ -1,1 +1,0 @@
-[Navigate to Home page](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki)
