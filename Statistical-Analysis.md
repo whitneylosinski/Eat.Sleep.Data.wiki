@@ -32,7 +32,7 @@ Another problem with running the linearRegressor is that the independent variabl
 
 If we just take the encoded neighborhood_cleansed value and try to run a linear regression on that, we get the following scatter plot and very low R2:
 
-![unranked]()
+![unranked](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/Betsy/Resources/Neighborhood_unranked_reg.PNG)
 
 However, just looking at the graph above, there is definitely a difference in price by neighborhood.  So now if instead of just taking the number name of the neighborhood, we rank them by the average price in the neighborhood, we now get the following linear regressions with R2 of 93%.
 
