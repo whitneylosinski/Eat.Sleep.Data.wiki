@@ -85,7 +85,7 @@ For the train_test_split method, we kept the default 75/25 split.  In addition, 
 
 To evaluate the model, a variety of metrics were employed.  These including the R-squared, adjusted R-Squared, Mean Squared Error and Mean Absolute Error.  These all produced very high levels.  As a result, we are addressing the concern our model's high success may be due to over-fitting.
 
-Next, to view the Random Forest Regressor Model notebook after feature selection, click the following link:
+To view the Random Forest Regressor Model notebook after feature selection, click the following link:
 - <a href = "https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/3_permutation_and_final_RFR_test.ipynb">RF Regressor Model after feature selection</a>
 
 After this preliminary "baseline" test prior to feature reduction, we continued testing the model with the same parameters as mentioned prior after each successive feature selection step performed.  For instance, we used a collinearity matrix to determine which features were being over-weighted and, thus, bucketed some of these columns and retested the random forest regressor.  We also used a permutation variant of a random forest feature importance listing method to determine which features were the highest contributors to successful prediction in our model and, likewise, retested our random forest regressor again after reducing features accordingly.  At this stage, however, we have discovered some oddities in our remaining features that appear to behave inconsistently when we re-run our model.  As such, we are currently investigating how to address these challenges.
