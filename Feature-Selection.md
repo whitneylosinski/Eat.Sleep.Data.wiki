@@ -26,7 +26,7 @@ This matrix clearly shows how all the review variables are highly correlated bet
 
 a.  We ran a test for over-fitting on the original dataset which showed using the full depth of training, the MSE of the test versus train model were significantly different.  
 
-![test vs train MSE full tree]()
+![test vs train MSE full tree](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/mlr_model/Resources/Full_tree_mse.PNG)
 
 However, when we reduced the training to "pruned" trees, the MSE of the test and training are much closer together.  So this demonstrates that letting the random forest train all the way down on all the variables will over fit the model.  
 
