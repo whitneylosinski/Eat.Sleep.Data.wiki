@@ -30,7 +30,7 @@ a.  We ran a test for over-fitting on the original dataset which showed using th
 
 However, when we reduced the training to "pruned" trees, the MSE of the test and training are much closer together.  So this demonstrates that letting the random forest train all the way down on all the variables will over fit the model.  
 
-![test vs train MSE on Pruned tree model]()
+![test vs train MSE on Pruned tree model](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/mlr_model/Resources/Pruned_tree_mse.PNG)
 
 
 
