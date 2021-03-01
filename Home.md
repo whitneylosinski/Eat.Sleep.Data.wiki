@@ -27,7 +27,7 @@ Table of Contents:
    * Data are hosted through Heroku Postgres
    * Raw data were uploaded to Postgres table and pulled through coding to perform ETL
     
-2. [ERD](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/EDR_Diagram_Eat_Sleep_Data.png)
+2. [ERD](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/ERD_Diagram_Eat_Sleep_Data.png)
    * Includes at least one join using Postgres (not python/pandas)
    * Includes at least one connection string (SQLAlchemy)
 
