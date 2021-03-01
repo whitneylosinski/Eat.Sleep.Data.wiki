@@ -5,7 +5,7 @@ Note:  this page is under development as we progress with the model.
 
 ## Machine Learning Model Development
 
-We tested to types of models; Multiple Linear Regression and Random Forest Regressor.  The details of each described below.
+We tested two types of models; Multiple Linear Regression and Random Forest Regressor.  The details of each are described below.
 
 ### Multiple Linear Regression:
 
