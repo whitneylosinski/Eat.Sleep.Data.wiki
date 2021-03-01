@@ -11,7 +11,7 @@ We tested to types of models; Multiple Linear Regression and Random Forest Regre
 
 Click the following link to go to the preliminary exploratory linearRegressor model:
 
-![MLR model ](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/mlr_model/mlr_model.ipynb)
+- <a href = "https://github.com/whitneylosinski/Eat.Sleep.Data/blob/mlr_model/mlr_model.ipynb"> MLR model </a>
 
 
 Since our target variable is "Price" which is continuous, we have selected to look at models that can predict continuous variables.  As such, we first chose to try a multiple linear regression model.  Following below are the steps included in the implementation of this first model:
