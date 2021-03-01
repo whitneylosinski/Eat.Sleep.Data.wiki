@@ -1,7 +1,7 @@
 ![logo](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/logo.png)
 <img src="https://www.huttonhotel.com/images/hero/partial/dt-broadway.jpg" width="280" align="right"/>
 
-# Welcome to the Eat.Sleep.Data wiki!
+# Welcome to the Eat.Sleep.Data Wiki!
 
 Have you ever thought about creating an AirBnb in your home but wondered how much money you could get for it?  Well, this app solves that problem for you.  Just use the drop down lists to select the neighborhood where your home is located and identify the amenities you will provide and the app will produce the expected rental rate you might receive.  This app currently works for Nashville, TN neighborhoods but can be expanded to include other cities.  
 
