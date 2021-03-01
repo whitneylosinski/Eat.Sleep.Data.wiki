@@ -67,21 +67,17 @@ ValueError: The least populated class in y has only 1 member, which is too few. 
 
 8.  Scaled the X_test and X_train because some of the variables have large values and many are just 1,0
 
-9.  
-
-
-
-
-
-
 Now Scaled
 
 
+RANDOM FOREST MODEL
+
+Since the linear regressor did not produce satisfactory results, we created a Random Forest Regressor Model.  This takes in all the same data sets and does the same cleaning/merge procedures as above except we now use OneHotEncoder on all objects except dropping the binary.  This gives 35 columns for Neighborhood. This is reasonable since the numbering of the neighborhoods is random so the 1-18 is not representative of the relative value of the neighborhood.   
+
+The selection of the test/train split is preliminarily set to the default 25/75.  In addition, the number of estimators has been randomly set to 100.  We also have not limited the depth of the calculation.   
+
+We look at many metrics to evaluate the model including R2, adjusted R2, MSE and MAE.  These all come in at very high levels.  This may be due to over-fitting of the model which we are now working on.
+
+We have used the permutatino method of calculating the feature importance.  We have noted that this matrix Changes when we re-run the model.  So again we will be investigating what is going on here.  
 
 
-
-
-
-Noted that several categorical variables such as neighborhood should be OneHotEncoded rather than label encoded.  Added the OneHotEncoding on all objects except dropping the binary.  This gives 35 columns for Neighborhood.  
-
-Added various evaluation metrics.  All produced very high correlations and scores.  
