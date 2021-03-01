@@ -4,10 +4,13 @@
 ### To make the Airbnb prediction model into a functional product, a Flask app was developed and deployed via Heroku. 
 ### Here is a link to the production version of the web app: [Production Web App](https://airbnb-price-prediction-pro.herokuapp.com/) [TBD]
 
-### Required Components
-* index.html - Webpage
-* app.py - Flask App and Webpage Routes
-* airbnb_price_predict.py - Python functions for taking inputs, predicting price using saved model, and returning results
-* Procfile - Heroku required file
+## Required Components
+### index.html - [Dashboard](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Dashboard) structure and formatting
 
-### The web app will take several inputs from the user, such as # of people the property can accommodate, # of bedrooms, etc. These inputs will be fed into a python file which loads the prediction model and will return the best price for the user. 
+### app.py - Flask App and Webpage Routes
+* This file is where the Flask app is initiated and routes are defined. The default route takes the user to the Dashboard page. There is a second version of the default route defined with the argument "methods=['POST']" declared. This tells the Flask App that the user has the ability to submit data via the web form. Within this route function, the user inputs are pulled from the web form using their "name" as specified in the html file. The function calls the model prediction function from the airbnb_price_predict.py file, and returns the result of that function back to the html file.
+
+### airbnb_price_predict.py - Transform inputs and run model prediction
+*This python script contains a function to load a saved model (.pickle), take and transform inputs for the model as arguments to be used as features, and predicts the price based on these inputs.
+
+### Procfile - Heroku required file
