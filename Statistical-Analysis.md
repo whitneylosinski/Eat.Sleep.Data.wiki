@@ -36,7 +36,7 @@ If we just take the encoded neighborhood_cleansed value and try to run a linear 
 
 However, just looking at the graph above, there is definitely a difference in price by neighborhood.  So now if instead of just taking the number name of the neighborhood, we rank them by the average price in the neighborhood, we now get the following linear regressions with R2 of 93%.
 
-![ranked by average price]()
+![ranked by average price](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/Betsy/Resources/Neighborhood_ranked_reg.PNG)
 
 Running this type of analysis through the others variables reveals that the "property_type" also requires ranking.  This variable is just names that get label encoded randomly.  Whereas ranking them by average for that property type also gives a good regression.  
 
