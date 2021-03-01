@@ -5,6 +5,10 @@ Note:  this page is under development as we progress with the model.
 
 ## Machine Learning Model Development
 
+We tested to types of models; Multiple Linear Regression and Random Forest Regressor.  The details of each described below.
+
+### Multiple Linear Regression:
+
 Click the following link to go to the preliminary exploratory linearRegressor model:
 
 ![MLR model ](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/mlr_model/mlr_model.ipynb)
@@ -70,14 +74,14 @@ ValueError: The least populated class in y has only 1 member, which is too few. 
 Now Scaled
 
 
-RANDOM FOREST MODEL
+### RANDOM FOREST MODEL
 
-Since the linear regressor did not produce satisfactory results, we created a Random Forest Regressor Model.  This takes in all the same data sets and does the same cleaning/merge procedures as above except we now use OneHotEncoder on all objects except dropping the binary.  This gives 35 columns for Neighborhood. This is reasonable since the numbering of the neighborhoods is random so the 1-18 is not representative of the relative value of the neighborhood.   
+Since the linear regressor did not produce satisfactory results, next we created a Random Forest Regressor Model.  This model was tested on the same datasets and used the same cleaning/merge procedures as the above MLR model except, in this case, we used OneHotEncoder (as opposed to LabelEnconder used prior) on all objects except dropping the binary.  This resulted in 35 columns for "Neighborhood". This is reasonable since the numbering of the neighborhoods is random so the 1-18 is not representative of the relative value of the neighborhood.   
 
-The selection of the test/train split is preliminarily set to the default 25/75.  In addition, the number of estimators has been randomly set to 100.  We also have not limited the depth of the calculation.   
+For the train_test_split method, we kept the default 75/25 split.  In addition, the number of estimators were set arbitrarily to 100.  We also did not limit the max_depth in the model and found that the model was able to handle all calculations well without governance.  
 
-We look at many metrics to evaluate the model including R2, adjusted R2, MSE and MAE.  These all come in at very high levels.  This may be due to over-fitting of the model which we are now working on.
+To evaluate the model, a variety of metrics were employed.  These including the R-squared, adjusted R-Squared, Mean Squared Error and Mean Absolute Error.  These all produced very high levels.  As a result, we are addressing the concern our model's high success may be due to over-fitting.
 
-We have used the permutatino method of calculating the feature importance.  We have noted that this matrix Changes when we re-run the model.  So again we will be investigating what is going on here.  
+We continued testing the model with the same parameters as mentioned prior in successive feature selection steps.  For instance, we used a collinearity matrix to determine which features were being over-weighted and, thus, bucketed some of these columns and retested the random forest regressor.  We also used a permutation variant of a random forest feature importance listing method to determine which features were the highest contributors to successful prediction in our model and, likewise, retested our random forest regressor again after reducing features accordingly.  At this stage, however, we have discovered some oddities in our remaining features that appear to behave inconsistently when we re-run our model.  As such, we are currently investigating how to address these challenges.
 
 
