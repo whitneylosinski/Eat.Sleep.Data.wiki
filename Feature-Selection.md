@@ -13,36 +13,24 @@ Based on this analysis, we bucketed some amenity variables together
 *  Kitchen_Essential = microwave, oven, refrigerator, kitchen_essential
 *  Bathroom Essentials = towels, bathroom_essentials
 
-2.  Individual feature regression and graphical analysis to determine if the variables may be predictive of price.
-
+2.  Multi-Collinearity of Review Ratings
 We ran a separate multicollinearity matrix for just the full_listings variables.  
 
 
 ![multicollinearity for full listings variables](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/mlr_model/listing_feature_reduct.png)
 
-This matrix clearly shows how all the review variables are highly correlated between themselves.  The regression analysis of the review variables shows that not only are they all correlated together, but they are not correlated with the price.  Therefore we dropped all the review variables.  
+This matrix clearly shows how all the review variables are highly correlated between themselves.  
+3.  After bucketing the amenities and reducing the review variables to just the overall review score and number of reviews, we used the permutation feature ranking method on the randomforestRegressor to identify the most important features.  We selected a cut-off value of .005 contribution to importance and ran the RFR on the remaining features.  This resulted in similarly high r2 as before since these features did not contribute to the overall model.  
 
+4.  Although this model gives good metrics, when we ran our application using these features, the results do not come out as expected so we are continuing our analysis of the variables to improve the results.  
 
-We ran a regression analysis and scatter plot/trend line analysis on all the potential feature variables in the full_listings file to see which ones would expect to contribute to the prediction of the price.
+a.  We ran a test for over-fitting on the original dataset which showed using the full depth of training, the MSE of the test versus train model were significantly different.  
 
-![regression review level vs average price]()
+![test vs train MSE full tree]()
 
-link to notebook
+However, when we reduced the training to "pruned" trees, the MSE of the test and training are much closer together.  So this demonstrates that letting the random forest train all the way down on all the variables will over fit the model.  
 
-In order to run the regression on neighborhood, we were required to change the variable from a label to a ranked number by average price.  We also looked at using the Log(price) because the distribution appears to be skewed rather than normal.  We also transformed the regression into the relationship between the neighborhood and the average price within that neighborhood in order to be able to get a linear model. 
-
-![]()  link to graph of skewed
-![]()  link to graph of log
-
-
-![Average Price in Neighborhood by rank](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/Betsy/Resources/NeighborhoodRegression.PNG)
-The r2 from sklearn metrics - r2_score for this model is .9311 which is very high. 
-
-
-
-
-
-
+![test vs train MSE on Pruned tree model]()
 
 
 
