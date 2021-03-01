@@ -9,7 +9,7 @@ We tested to types of models; Multiple Linear Regression and Random Forest Regre
 
 ### Multiple Linear Regression:
 
-Click the following link to go to the preliminary exploratory linearRegressor model:
+To view the the preliminary exploratory linearRegressor model notebook, click the following link:
 
 - <a href = "https://github.com/whitneylosinski/Eat.Sleep.Data/blob/mlr_model/mlr_model.ipynb"> MLR model </a>
 
@@ -76,12 +76,18 @@ Now Scaled
 
 ### RANDOM FOREST MODEL
 
+To view the the preliminary Random forest Regressor model notebook, click the following link:
+- <a href = "https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/1_RFR_Baseline_test.ipynb"> MLR model before feature selection</a>
+
 Since the linear regressor did not produce satisfactory results, next we created a Random Forest Regressor Model.  This model was tested on the same datasets and used the same cleaning/merge procedures as the above MLR model except, in this case, we used OneHotEncoder (as opposed to LabelEnconder used prior) on all objects except dropping the binary.  This resulted in 35 columns for "Neighborhood". This is reasonable since the numbering of the neighborhoods is random so the 1-18 is not representative of the relative value of the neighborhood.   
 
 For the train_test_split method, we kept the default 75/25 split.  In addition, the number of estimators were set arbitrarily to 100.  We also did not limit the max_depth in the model and found that the model was able to handle all calculations well without governance.  
 
 To evaluate the model, a variety of metrics were employed.  These including the R-squared, adjusted R-Squared, Mean Squared Error and Mean Absolute Error.  These all produced very high levels.  As a result, we are addressing the concern our model's high success may be due to over-fitting.
 
-We continued testing the model with the same parameters as mentioned prior in successive feature selection steps.  For instance, we used a collinearity matrix to determine which features were being over-weighted and, thus, bucketed some of these columns and retested the random forest regressor.  We also used a permutation variant of a random forest feature importance listing method to determine which features were the highest contributors to successful prediction in our model and, likewise, retested our random forest regressor again after reducing features accordingly.  At this stage, however, we have discovered some oddities in our remaining features that appear to behave inconsistently when we re-run our model.  As such, we are currently investigating how to address these challenges.
+Next, to view the Random Forest Regressor Model notebook after feature selection, click the following link:
+- <a href = "https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/3_permutation_and_final_RFR_test.ipynb">RF Regressor Model after feature selection</a>
+
+After this preliminary "baseline" test prior to feature reduction, we continued testing the model with the same parameters as mentioned prior after each successive feature selection step performed.  For instance, we used a collinearity matrix to determine which features were being over-weighted and, thus, bucketed some of these columns and retested the random forest regressor.  We also used a permutation variant of a random forest feature importance listing method to determine which features were the highest contributors to successful prediction in our model and, likewise, retested our random forest regressor again after reducing features accordingly.  At this stage, however, we have discovered some oddities in our remaining features that appear to behave inconsistently when we re-run our model.  As such, we are currently investigating how to address these challenges.
 
 
