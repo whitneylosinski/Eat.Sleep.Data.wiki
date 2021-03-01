@@ -34,7 +34,8 @@ However, when we reduced the training to "pruned" trees, the MSE of the test and
 
 ![test vs train MSE on Pruned tree model](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/mlr_model/Resources/Pruned_tree_mse.PNG)
 
-This test was run both before and after feature reduction with similarly poor results.  We are now examining the data closer to see how best to resolve this issue.  
+This test was run both before and after feature reduction with similarly poor results.  We are now examining the data closer to see how best to resolve this issue. One issue we are beginning to identify is outliers or user input errors in the airbnb data itself. For example, this is a scatter plot of avg price within each number of bedrooms. The red circle identifies a listing that has 30 bedrooms, but is actually an apartment building, and each listing is a single apartment. 
 
+![Price vs Bedrooms Outlier](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/price_vs_bedrooms.png)
 
 
