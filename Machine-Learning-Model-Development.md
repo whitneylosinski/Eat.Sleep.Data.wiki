@@ -10,7 +10,7 @@ Click the following link to go to the preliminary exploratory linearRegressor mo
 ![MLR model ](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/mlr_model/mlr_model.ipynb)
 
 
-Since our target variable is "Price" which is continuous, we have selected to look at models that can predict continuous variables.  We chose to start with a multiple linear regression model.  The following is the steps included in the model:
+Since our target variable is "Price" which is continuous, we have selected to look at models that can predict continuous variables.  As such, we first chose to try a multiple linear regression model.  Following below are the steps included in the implementation of this first model:
 
 1.  Dependencies:
 
@@ -38,7 +38,7 @@ Since our target variable is "Price" which is continuous, we have selected to lo
 
 Note that Heroku rotates credentials periodically and updates applications where the database is attached so the credentials can change. 
 
-3.  Dropped the following variables for first pass:
+3.  Dropped the following variables for the first pass:
 
 *  Long
 *  Lat
