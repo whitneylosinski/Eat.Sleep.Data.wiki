@@ -69,4 +69,10 @@ So another cleaning of the data will include:
 
 Ranking - will rank neighborhood and property-type by average price.
 
-The ranking of these fields does not help the regression because there is still a high variability within neighborhood.  When running the first graph above, although the means seem to be highly correlated to neighborhood, the variance is very high within the neighborhoods.  Random Forest will probably be the best model for this data since so many variables are categorical.  
+The ranking of these fields does not help the regression because there is still a high variability within neighborhood.  When running the first graph above, although the means seem to be highly correlated to neighborhood, the variance is very high within the neighborhoods.  Random Forest will probably be the best model for this data since so many variables are categorical. 
+
+OUTLIER ANALYSIS
+
+We believe the random forest is being driven by some outliers in the data.  We have found several instances where the data cannot be correct and want to see if there is some python based methodology to identify these.   Outliers can be caused by variance in the data or by a mistake made in entering the data or collecting the data.  If we can identify the mistakes, then we can delete the rows or ignore them but if it is variance then that can remain or be handled some other way.  
+
+The easiest method to use to identify outliers is to use visualizations.  
