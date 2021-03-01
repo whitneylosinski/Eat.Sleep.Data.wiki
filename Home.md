@@ -59,7 +59,7 @@ ML Model fine tuning
 ### [Dashboard](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Dashboard)
 
 *  Development technology
-*  Flask integration
+*  [Flask Integration](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Flask-App-via-Heroku)
 *  How Published and how to use
 
 Lets put the web app link in that picture
