@@ -92,8 +92,8 @@ To view the most recent Random Forest Regressor Model notebook after feature sel
 
 The following graph illustrates the metrics resulting from our baseline and current models.  The difference between them is further exploration of the data after discovering the over fitting of the RF model.  
 
-![Baseline Metrics]()
+![Baseline Metrics](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/Metrics_baseline.PNG)
 
-![After Adjustments Metrics]()
+![After Adjustments Metrics](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/Metrics_after.PNG)
 
 
