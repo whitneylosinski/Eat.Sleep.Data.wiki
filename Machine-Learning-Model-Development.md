@@ -89,3 +89,11 @@ Following this preliminary "baseline" test prior to feature reduction, we contin
 
 To view the most recent Random Forest Regressor Model notebook after feature selection, click the following link:
 - <a href = "https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/3_permutation_and_final_RFR_test.ipynb">RF Regressor Model after feature selection</a>
+
+The following graph illustrates the metrics resulting from our baseline and current models.  The difference between them is further exploration of the data after discovering the over fitting of the RF model.  
+
+![Baseline Metrics]()
+
+![After Adjustments Metrics]()
+
+
