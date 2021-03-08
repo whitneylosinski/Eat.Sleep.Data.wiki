@@ -27,10 +27,11 @@ The Pre-Processing of data was similar on both although we used a standard scale
 
 4.  Merge the new Label Encoded variables into the merged dataset and drop the original named variables
 
-5.  For the Linear Regression, after splitting into test/train, each portion is separately scaled using StandardScaler
+5.  For the Baseline Linear Regression, after splitting into test/train, each portion is separately scaled using StandardScaler
 
-6.  For the Random Forest, we used OneHotEncoding to convert the Neighbourhood_cleansed into separate features. 
-
+6.  For the Random Forest, we used OneHotEncoding to convert the Neighbourhood_cleansed into separate features.
+ 
+7.  Used pd.get_dummies to encode the "month" variable
 
 
 ### Multiple Linear Regression:
