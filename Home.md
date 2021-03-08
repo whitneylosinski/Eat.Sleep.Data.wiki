@@ -36,16 +36,12 @@ Table of Contents:
 *  Pre-Processing Data - description
 *  Description of how data was split into training and testing sets
  
-First pass Test preliminary ML models
+Preliminary ML models
 *  Explain selection of model choice limitations and benefits
-*  Multiple Regression on all data
 
 ML Model fine tuning
-*  Explain changes in model choice if there was a change between Seg 2 and 3
-*  Description of how the model was trained
-*  Description and explanation of confusion matrix and final score
-*  How the model addresses the problem we are solving
-*  Statistical analysis
+*  Comparison of model results
+
 
 ### [Feature Selection](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Feature-Selection)
 
@@ -61,7 +57,6 @@ Clean data after preliminary ML run
 *  [Flask Integration](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Flask-App-via-Heroku)
 *  How Published and how to use
 
-Lets put the web app link in that picture
 
 ### Presentation
 
