@@ -34,17 +34,11 @@ Table of Contents:
 ### [Machine Learning Model Development](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Machine-Learning-Model-Development)
 
 *  Pre-Processing Data - description
-*  Description of feature engineering and selection with team's decision process
 *  Description of how data was split into training and testing sets
  
 First pass Test preliminary ML models
 *  Explain selection of model choice limitations and benefits
 *  Multiple Regression on all data
-
-### [Feature Selection](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Feature-Selection)
-
-Clean data after preliminary ML run
-*  Colinearity matrix
 
 ML Model fine tuning
 *  Explain changes in model choice if there was a change between Seg 2 and 3
@@ -52,6 +46,14 @@ ML Model fine tuning
 *  Description and explanation of confusion matrix and final score
 *  How the model addresses the problem we are solving
 *  Statistical analysis
+
+### [Feature Selection](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Feature-Selection)
+
+Clean data after preliminary ML run
+*  Colinearity matrix
+*  Description of feature engineering and selection with team's decision process
+
+
 
 ### [Dashboard](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Dashboard)
 
