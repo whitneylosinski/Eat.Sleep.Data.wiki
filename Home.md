@@ -46,7 +46,7 @@ ML Model fine tuning
 ### [Feature Selection](https://github.com/whitneylosinski/Eat.Sleep.Data/wiki/Feature-Selection)
 
 Clean data after preliminary ML run
-*  Colinearity matrix
+*  Collinearity matrix
 *  Description of feature engineering and selection with team's decision process
 
 
