@@ -5,7 +5,33 @@ Note:  this page is under development as we progress with the model.
 
 ## Machine Learning Model Development
 
-We tested two types of models; Multiple Linear Regression and Random Forest Regressor.  The details of each are described below.
+We tested two types of models; Multiple Linear Regression and Random Forest Regressor.  
+The Pre-Processing of data was similar on both although we used a standard scaler on the Linear Regression which is not necessary for a Random Forest.  
+
+### Pre-processing the data within the MLM
+
+1.  Dropped the following variables for the first pass:
+
+*  longitude - overlap with neighborhood
+*  latitude - overlap with neighborhood
+*  price - used price from CY dataset rather than full listings
+*  host_since - this date was used to calculate days_hosting
+*  last_scraped- this date was used to calculate days_hosting
+   *  These two are combined into the variable days_hosting by taking the difference between them.
+
+2.  Merge the 3 data files
+
+*   After merging by ID, dropped ID since it is a unique identifier
+
+3.   Use label Encoder on all object variables except the binary ones
+
+4.  Merge the new Label Encoded variables into the merged dataset and drop the original named variables
+
+5.  For the Linear Regression, after splitting into test/train, each portion is separately scaled using StandardScaler
+
+6.  For the Random Forest, we used OneHotEncoding to convert the Neighbourhood_cleansed into separate features. 
+
+
 
 ### Multiple Linear Regression:
 
@@ -42,29 +68,13 @@ Since our target variable is "Price" which is continuous, we have selected to lo
 
 Note that Heroku rotates credentials periodically and updates applications where the database is attached so the credentials can change. 
 
-3.  Dropped the following variables for the first pass:
-
-*  Long
-*  Lat
-*  Price - used price from CY dataset rather than full listings
-*  host since
-*  date scraped
-   *  These two are combined into the variable days hosting by taking the difference between them.
-
-4.  Merge the 3 data files
-
-*   After merging by ID, dropped ID since it is a unique identifier
-
-5.   Use label Encoder on the object variables except the binary ones
-
-*  Merge the new Label Encoded variables into the merged dataset and drop the original named variables
-*  Neighborhood is 1 - 35 but this is not numerically related to the price - these are randomly named. 
 
 6. The data is divided between X and y to get ready for the MLM training
 *  X = merged file less the target variable "price"
 *  y = target variable "price"
 
 7.  The data is now split between test and Training data sets using the default 75/25 split.  
+
 *  Ran the model with the "stratify" option in train test and split which results in this error:
 ValueError: The least populated class in y has only 1 member, which is too few. The minimum number of groups for any class cannot be less than 2.
 *  Removed the stratify option for baseline
