@@ -40,7 +40,7 @@ However, just looking at the graph above, there is definitely a difference in pr
 
 Running this type of analysis through the others variables reveals that the "property_type" also requires ranking.  This variable is just names that get label encoded randomly.  Whereas ranking them by average for that property type also gives a good regression.  
 
-![property_type ranked](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/Betsy/Resources/Property_type_by_rank.PNG)
+![property_type ranked](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/regression_propertytype_ranked.PNG)
 
 the R2 from this ranking is 0.50.  This graph reveals that there is an outlier amongst the property types.  It turns out that there is one very large villa in the airbnb listings that is an outlier in many ways that shows up in the amenities as well.  
 
