@@ -5,7 +5,7 @@ Notes on the data:
 
 Exploring the relationship between neighborhood and price using R
 
-![](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/Betsy/Resources/Mean_Price_by_Neighborhood.png)
+![](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/Mean_Price_by_Neighborhood.png)
 
 There is a fairly big range between $100 - $300
 
