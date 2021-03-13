@@ -9,31 +9,15 @@ Exploring the relationship between neighborhood and price using R
 
 There is a fairly big range between $100 - $300
 
-Looked at density function to see if normally distributed:
+Looked at density function which showed it is not normally distributed.  The density function of the log(x) is much more normally distributed but has a double maximum which may cause problems for the machine learning if we use log(x).  
 
-![](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/Betsy/Resources/Density_of_Mean_Price_per_Neighborhood.png)
-
-the price is clearly not normally distributed across neighborhoods.  So the following is a graph of the density of the log(X)
-
-![](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/Betsy/Resources/Logof%20Price%20density.png)
-
-This is closer to normally distributed so we may want to make our predictive variable Log (X) to see if that helps.
-
-
-
-We ran linear regression on just the listing and Calendar year  (no amenities).  I used X.shape
-X_new = SelectKBest(chi2,k=20).fit_transform(X,y)
-X_new.shape
+We ran linear regression on just the listing and Calendar year  (no amenities).  I used X.shape X_new = SelectKBest(chi2,k=20).fit_transform(X,y) X_new.shape
 
 which is a feature selector built in sklearn to try and get best features.  The highest individual came out as only 9% R2 based on host days.  Increasing to k=20 increases the R2 to .50.  Changing y to log(y) increases the R2 to .57 which is similar to results including all amenities feature.
 
-
 Another problem with running the linearRegressor is that the independent variables should also be continuous but in our data sets, they are categorical or dichotomous.  The example above of the neighborhood reveals that this variable is categorical - the question asked of the model is which neighborhood does the data point belong to?  So we need to convert this to a continuous variable that is suitable for linear regression.  So to examine this, we created a linear regression file for all the full_listing variables individually.  
 
-If we just take the encoded neighborhood_cleansed value and try to run a linear regression on that, we get the following scatter plot and very low R2:
-
-![unranked](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/Betsy/Resources/Neighborhood_unranked_reg.PNG)
-
+If we just take the encoded neighborhood_cleansed value and try to run a linear regression on that, we get a very low R2.
 However, just looking at the graph above, there is definitely a difference in price by neighborhood.  So now if instead of just taking the number name of the neighborhood, we rank them by the average price in the neighborhood, we now get the following linear regressions with R2 of 93%.
 
 ![ranked by average price](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/Regression_neighborhood_ranked.PNG)
