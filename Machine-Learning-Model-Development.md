@@ -49,7 +49,7 @@ ValueError: The least populated class in y has only 1 member, which is too few. 
 
 To view the the preliminary exploratory linearRegressor model notebook, click the following link:
 
-- <a href = "https://github.com/whitneylosinski/Eat.Sleep.Data/blob/mlr_model/mlr_model.ipynb"> MLR model </a>
+- <a href = "https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/Machine_Learning_Notebooks/000_Baseline_Linear_Regression.ipynb"> MLR model </a>
 
 
 Since our target variable is "Price" which is continuous, we have selected to look at models that can predict continuous variables.  As such, we first chose to try a multiple linear regression model.  Following below are the steps included in the implementation of this first model:
