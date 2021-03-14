@@ -120,3 +120,5 @@ The following graph illustrates the metrics resulting from our baseline tests as
 ![After Adjustments Metrics](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/Metrics_after.PNG)
 
 
+# Note, this concludes the initial "draft" testing exploration process which included the calendar data.  To learn about the additional testing procedures which occurred after dropping the calendar data and lead to the final Random Forest Regressor model, refer back to the homepage Readme under the heading "Second Round Machine Learning Model Tests" and follow to the end.
+
