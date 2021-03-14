@@ -5,7 +5,7 @@ Note:  this page is under development as we progress with the model.
 
 ## Machine Learning Model Development
 
-We tested several machine learning models of which the two major ones are: Multiple Linear Regression and Random Forest Regressor.  We tested Ridge Regression, Lasso Regression, and Partial Least Squares regression but they all performed similarly to the Linear Regression so we did not pursue those.  We also tested AGBoost and Neural networks and found those likewise did not improve performance over the Random Forest.  So our additional work has been concentrated on the Random Forest.  
+In the first round of tests, we experimented with several machine learning models.  The greatest amount of focus was expended to test Multiple Linear Regression and Random Forest Regressor.  Furthermore, we tested Ridge Regression, Lasso Regression, and Partial Least Squares regression but they all performed similarly to the Linear Regression so we did not pursue those beyond the scope of the linear regression test.  We also tested XGBoost and Neural networks and found those likewise did not improve performance over the Random Forest.  So our additional work was concentrated on the Random Forest in the initial testing stage.
 
 The Pre-Processing of data was similar on all although we used a standard scaler on the Linear Regression which is not necessary for a Random Forest.  
 
@@ -100,7 +100,7 @@ Note that Heroku rotates credentials periodically and updates applications where
 To view the the preliminary Random forest Regressor model notebook, click the following link:
 - <a href = "https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/1_RFR_Baseline_test.ipynb"> MLR model before feature selection</a>
 
-Since the linear regressor did not produce satisfactory results, next we created a Random Forest Regressor Model.  This model was tested on the same datasets and used the same cleaning/merge procedures as the above MLR model except, in this case, we used OneHotEncoder (as opposed to LabelEnconder) on all objects except dropping the binary.  This resulted in 35 columns for "Neighborhood". This is reasonable since the numbering of the neighborhoods is random so the 1-18 is not representative of the relative value of the neighborhood.   
+Since the linear regressor did not produce satisfactory results, we followed this venture by creating a Random Forest Regressor Model.  This model was tested on the same datasets and used the same cleaning/merge procedures as the above MLR model except, in this case, we used OneHotEncoder (as opposed to LabelEnconder) on all objects except dropping the binary.  This resulted in 35 columns for "Neighborhood". This is reasonable since the numbering of the neighborhoods is random so the 1-18 is not representative of the relative value of the neighborhood.   
 
 For the train_test_split method, we kept the default 75/25 split.  In addition, the number of estimators for the Random Forest was set arbitrarily to 100.  We also did not limit the max_depth in the model and found that the model was able to handle all calculations well without governance.  However, running a test model using a limited number of leaves increased the R2 significantly.  This is being explored for the final model.  
 
@@ -108,12 +108,12 @@ To evaluate the model, a variety of metrics were employed.  These include the R-
 
 Following preliminary "baseline" testing prior to feature reduction, we explored possible over-fitting indications.  First, we used a collinearity matrix to determine which features were being over-weighted.  The result of this was that we bucketed some of these columns and retested the RF model.  We also did some more deep exploration into the data and found that there may be a problem with the way the CY seasonality data is being treated by the RF algorithm.  At this stage, however, we have discovered additional oddities in our remaining features that appear to behave inconsistently when we re-run our model.  As such, we are currently investigating how to address these challenges by re-examining outliers and other unexpected traits in the dataset.
 
-For feature selection, we have used a permutation variant of a random forest feature importance listing method to determine which features are the highest contributors to successful prediction in our model and, likewise, retested our random forest regressor again after reducing features accordingly.  None of the feature reduction techniques has contributed to improve the metrics to our model.  
+For feature selection, we have used a permutation variant of a random forest feature importance listing method to determine which features are the highest contributors to successful prediction in our model and, likewise, retested our random forest regressor again after reducing features accordingly.  None of the feature reduction techniques contributed significantly to improve the metrics from our model.  
 
-To view the most recent Random Forest Regressor Model notebook after feature selection, click the following link:
+To view this version of the Random Forest Regressor Model notebook after feature selection, click the following link:
 - <a href = "https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/3_permutation_and_final_RFR_test.ipynb">RF Regressor Model after feature selection</a>
 
-The following graph illustrates the metrics resulting from our baseline and current models.  The difference between them is further exploration of the data after discovering the over fitting of the RF model.  
+The following graph illustrates the metrics resulting from our baseline tests as well as the tests after feature reduction.  The difference between them is further exploration of the data after discovering the over fitting of the RF model.  
 
 ![Baseline Metrics](https://github.com/whitneylosinski/Eat.Sleep.Data/blob/main/PNGs/Metrics_baseline.PNG)
 
